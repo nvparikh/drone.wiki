@@ -31,7 +31,7 @@ its not based on spatial corridor of <x,y,z>-<x',y',z'>.
 constraints <x0,t>, 0<t<Inf, will invalidate that position since both x and t are not increasing linearly.
 
 The previous implementation is based on following calculations
-![google-photos 92@gmail.com GITHUB album Dec 15 image](https://photos.app.goo.gl/p2MWRtPDQfwMnmLU7)
+[[https://github.com/nvparikh/drone/blob/master/Codes/resources/attempt1_corridor_calculation.jpg]]
 ------------------------------------------------------------
 
 Attempt 2:-
